@@ -1,4 +1,4 @@
-import { ref, watch } from 'vue'
+import { ref } from 'vue'
 
 export type Theme = 'light' | 'dark'
 export type FontSize = 'small' | 'medium' | 'large'
