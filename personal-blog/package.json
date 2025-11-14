@@ -1,0 +1,22 @@
+{
+  "name": "personal-blog",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "prepare-deploy": "node -e \"console.log('请运行: bash scripts/prepare-deploy.sh (Linux/Mac) 或 powershell scripts/prepare-deploy.ps1 (Windows)')\""
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.2"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.81.1",
+    "vue": "^3.5.24",
+    "vue-router": "^4.6.3"
+  }
+}
